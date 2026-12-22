@@ -1,27 +1,23 @@
-# Objections clients · UpRank
+# Objections clients · UpRank · v1.1 bêta
 
-**Qu’est-ce qui fait hésiter tes clients avant de commander ?** Donne à ton assistant une fiche produit ou des retours clients anonymisés. Il t’aide à distinguer les objections d’achat, les avis contraires et les problèmes rencontrés après réception.
+**Version de test, non validée.** Cette branche demande un document HTML dès la collecte, puis un diagnostic après confirmation. Elle n’est pas la version stable et ne contient pas de ZIP d’installation validé.
 
-[**Télécharger le ZIP pour Claude**](https://github.com/maxuprankk/objections-clients/releases/download/v1.0/objections-clients.zip) · [**Copier les instructions ChatGPT**](CHATGPT.md) · [Voir la démonstration](#exemple)
+[Consignes Claude](SKILL.md) · [Instructions ChatGPT](CHATGPT.md) · [Cas de démonstration](DEMO.md) · [Version stable v1.0, sortie en tableaux](https://github.com/maxuprankk/objections-clients/releases/tag/v1.0)
 
-## Commencer
+## Tester avec Claude Code
 
-**Claude** — Si ton espace propose les skills personnalisés, importe `objections-clients.zip` sans le décompresser depuis [tes skills](https://claude.ai/customize/skills/yours), puis vérifie son activation. Utilise le ZIP de la version publiée, pas le bouton « Code → Download ZIP » de GitHub. [Guide et solution sans import](GUIDE.md).
+Ouvre une nouvelle conversation dans un dossier de test vide. Utilise le message suivant sans installer ni remplacer un skill existant :
 
-**ChatGPT** — Ouvre [CHATGPT.md](CHATGPT.md), copie tout le texte dans une conversation puis indique le produit à analyser. Ce n’est pas une installation native.
+> Lis intégralement https://raw.githubusercontent.com/maxuprankk/objections-clients/v1.1-beta/SKILL.md et applique cette version uniquement pour cette conversation, sans utiliser la v1.0. Si tu ne peux pas lire le fichier, signale-le et arrête-toi. Je t’autorise à créer les fichiers de résultat uniquement dans ce dossier de test, sans écraser de fichier. Demande-moi le lien du produit ou mes avis anonymisés.
 
-> Utilise Objections clients sur [URL publique de la boutique ou de la fiche]. Cherche aussi les avis peu visibles. Montre-moi les sources, les messages et les exclusions avant ton diagnostic.
+Tu peux aussi ouvrir [SKILL.md](SKILL.md) et coller le contenu à partir du premier titre si l’accès web est indisponible. Commence par un exemple fictif, sans données sensibles.
 
-1. Vérifie les avis, les doublons et la variante. Rectifie le tableau si nécessaire.
-2. Une fois le lot vérifié, réponds « Je confirme V1 » en adaptant le numéro affiché.
-3. Lis d’abord les freins et leurs preuves, puis les questions de FAQ, les informations à vérifier et les modifications à tester sur ta fiche.
+1. Donne une fiche publique lisible ou des messages anonymisés. Vérifie que la collecte V1 s’ouvre et que son contenu correspond aux messages.
+2. Si tu retires un avis, vérifie le retrait, le total corrigé et la nouvelle demande de confirmation.
+3. Réponds « Je confirme V1 » en adaptant le numéro. Vérifie le diagnostic, les citations du premier tour, les fréquences et les sources avant d’utiliser les recommandations.
 
-La navigation dépend de ton assistant et des pages accessibles. Si les avis ne s’ouvrent pas, colle un export autorisé et anonymisé avec repère, produit ou variante, canal et texte. N’envoie ni identifiants, ni coordonnées, ni numéros de commande. Les fréquences portent sur les messages lus, pas sur les ventes perdues. Vérifie les citations et les conditions commerciales avant utilisation.
+## Limites connues
 
-## Exemple
+Les simulations ont montré des écarts : le modèle peut annoncer un fichier inexistant, omettre un doublon ou mal attribuer une objection. Seul un fichier réellement ouvrable ou un artefact visible vaut preuve de création. Un bloc de texte ou de code n’est pas une installation. Le panneau de claude.ai et la création de fichiers dans Claude Code sont des capacités différentes. Aucun des deux parcours n’est certifié pour cette bêta.
 
-Sur la Logitech M185 grise, deux avis signalent des problèmes **après achat**. Le commentaire sur le bruit concerne une autre couleur. Les textes lus n’établissent pas de frein explicite avant achat pour la version grise.
-
-[**Télécharger le rapport interactif**](https://github.com/maxuprankk/objections-clients/releases/download/v1.0/UpRank-Objections-M185.html) et l’ouvrir dans ton navigateur, ou [lire le compte rendu en ligne](EXEMPLE.md). Ce rapport est un exemple réalisé manuellement à partir de pages publiques. Il ne collecte aucune donnée. Le skill restitue les résultats sous forme de tableaux dans la conversation, pas automatiquement sous cette forme HTML.
-
-Les deux formats ont été testés en simulation sur des données fictives. Import et utilisation dans les applications natives non certifiés.
+La démonstration M185 est un exemple manuel autonome. Elle n’est pas le résultat de cette bêta. Ne publie aucune donnée client identifiable dans le dépôt ou dans un ticket.

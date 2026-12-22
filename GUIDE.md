@@ -1,23 +1,15 @@
-# Objections clients · guide de prise en main
+# Objections clients · v1.1 bêta
 
-Trouve ce qui fait hésiter avant l’achat et choisis quelle information ajouter à la fiche. Tu obtiens les mots des clients, la fréquence dans les messages lus, les désaccords et des pistes pour répondre, améliorer la page et tester une publicité.
+Obtiens un premier document qui te permet de vérifier les avis, puis un diagnostic qui relie les freins aux preuves et aux actions. L’exemple de souris n’est pas le rapport de ta boutique.
 
-## Dans Claude
+## Tester dans Claude
 
-1. Vérifie que ton compte et ton espace autorisent les skills personnalisés et leur activation. Si elle est accessible, ouvre la [page des skills Claude](https://claude.ai/customize/skills/yours).
-2. Si l’import est proposé, sélectionne le ZIP `objections-clients.zip` sans le décompresser, puis vérifie que le skill est bien activé. L’import et la navigation dépendent des fonctions disponibles dans ton espace.
-3. Pour démarrer par une URL, vérifie séparément que Claude peut rechercher et ouvrir des pages web. Le ZIP ajoute une méthode, pas un navigateur. Dans une nouvelle conversation, remplace le texte entre crochets ci-dessous par ton lien public.
+Cette branche est expérimentale. Pour la tester sans modifier ton installation stable, ouvre une nouvelle conversation et fournis les instructions de [SKILL.md](SKILL.md) à partir du premier titre. Le ZIP v1.0 n’inclut pas ce changement. Vérifie séparément les permissions de navigation et de création de fichiers.
 
-> Utilise Objections clients sur [URL de ma boutique]. Cherche aussi les avis peu visibles et montre-moi les sources et les messages à vérifier.
+> Utilise Objections clients sur [URL publique de ma fiche produit]. Cherche les avis peu visibles et montre-moi la collecte à vérifier.
 
-Pour cibler un article, utilise directement sa fiche et précise la variante. Vérifie une citation sur la page d’origine avant de tirer une conclusion. Une plateforme peut bloquer la lecture, une sélection d’avis peut être biaisée et les pages peuvent mélanger plusieurs produits.
+- **Dès la collecte** : vérifie le document « Collecte V1 » avant de répondre. Dans claude.ai, cherche l’artefact affiché si la fonction est disponible. Dans Claude Code, ouvre le fichier `objections-collecte-v1.html` indiqué dans ton espace de travail. Vérifie que tu as autorisé l’écriture dans le dossier de ton choix ; le ZIP seul n’accorde aucun droit.
+- **Pour corriger** : précise les lignes à retirer. Vérifie le nouveau document V2 et son total.
+- **Pour analyser** : réponds « Je confirme V1 » ou indique le numéro actuel. Ouvre le second document, par exemple `objections-diagnostic-v1.html`. Garde la collecte à côté pour vérifier les repères. Une correction n’est pas une confirmation.
 
-## Avant de lancer le diagnostic
-
-Vérifie les sources, la variante, les copies et le total. Si une ligne est mal attribuée, indique son repère et la correction : une nouvelle version remplace la précédente. Quand le tableau est juste, réponds **Je confirme V1** (remplace V1 par la version affichée). Le diagnostic renvoie aux lignes du tableau : garde les deux messages dans la même conversation. Une confirmation ne garantit ni l’exhaustivité ni la véracité des témoignages.
-
-## Si l’accès est limité
-
-- Pas d’import ? Décompresse le ZIP localement et colle le corps de SKILL.md à partir du titre dans une conversation, puis envoie le lien ou les textes. Ce n’est pas une installation.
-- Pas de navigation ou avis illisibles ? Ouvre la rubrique d’avis, déplie les textes et consulte les pages suivantes. Colle un échantillon varié ou joins, si possible, un export autorisé avec les colonnes repère anonyme, produit ou variante, canal, texte. Retire noms, coordonnées et références de commande. N’envoie pas de lien privé.
-- Contrôle les informations commerciales avant toute utilisation. Une plainte après achat n’est pas à elle seule une objection avant achat.
+Si tu ne reçois que du code HTML, la création n’est pas confirmée. Enregistre le document entier dans un fichier `.html` en texte brut et ouvre-le localement. Le skill ne peut ni activer ni garantir le panneau natif. Sans navigation, colle des messages anonymisés (repère, produit, canal, texte). Ne transmets pas de coordonnées, de commandes identifiables ou de données sensibles. Vérifie les sources et les faits commerciaux avant utilisation.
