@@ -4,7 +4,7 @@ Obtiens un premier document qui te permet de vérifier les avis, puis un diagnos
 
 ## Tester dans Claude
 
-Cette branche est expérimentale. Pour la tester sans modifier ton installation stable, ouvre une nouvelle conversation et fournis les instructions de [SKILL.md](SKILL.md) à partir du premier titre. Le ZIP v1.0 n’inclut pas ce changement. Vérifie séparément les permissions de navigation et de création de fichiers.
+La v1.1 est en test sur la branche principale du dépôt. Pour la tester sans modifier ton installation stable, ouvre une nouvelle conversation et fournis les instructions de [SKILL.md](SKILL.md) à partir du premier titre. Le ZIP v1.0 n’inclut pas ce changement. Vérifie séparément les permissions de navigation et de création de fichiers.
 
 > Utilise Objections clients sur [URL publique de ma fiche produit]. Cherche les avis peu visibles et montre-moi la collecte à vérifier.
 

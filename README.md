@@ -1,14 +1,16 @@
-# Objections clients · UpRank · v1.1 bêta
+# Objections clients · UpRank
 
-**Version de test, non validée.** Cette branche demande un document HTML dès la collecte, puis un diagnostic après confirmation. Elle n’est pas la version stable et ne contient pas de ZIP d’installation validé.
+**Mise à jour v1.1 bêta — deux documents HTML au lieu des tableaux du chat.** Les instructions de ce dépôt demandent maintenant une collecte à vérifier dès le premier échange, puis un diagnostic après ta confirmation. Le diagnostic présente les problèmes et les preuves avant les recommandations.
 
-[Consignes Claude](SKILL.md) · [Instructions ChatGPT](CHATGPT.md) · [Cas de démonstration](DEMO.md) · [Version stable v1.0, sortie en tableaux](https://github.com/maxuprankk/objections-clients/releases/tag/v1.0)
+**Déjà installé ?** La mise à jour de GitHub ne modifie pas ton installation locale. Pour tester la v1.1, charge le [SKILL.md actuel](SKILL.md) depuis ce dépôt. Le ZIP de la dernière version stable contient toujours la v1.0. La création automatique des fichiers reste en test.
+
+[Guide Claude](GUIDE.md) · [Instructions ChatGPT](CHATGPT.md) · [Cas de démonstration](DEMO.md) · [Version stable v1.0, sortie en tableaux](https://github.com/maxuprankk/objections-clients/releases/tag/v1.0)
 
 ## Tester avec Claude Code
 
 Ouvre une nouvelle conversation dans un dossier de test vide. Utilise le message suivant sans installer ni remplacer un skill existant :
 
-> Lis intégralement https://raw.githubusercontent.com/maxuprankk/objections-clients/v1.1-beta/SKILL.md et applique cette version uniquement pour cette conversation, sans utiliser la v1.0. Si tu ne peux pas lire le fichier, signale-le et arrête-toi. Je t’autorise à créer les fichiers de résultat uniquement dans ce dossier de test, sans écraser de fichier. Demande-moi le lien du produit ou mes avis anonymisés.
+> Consulte https://github.com/maxuprankk/objections-clients et lis le fichier SKILL.md à la racine de la branche principale main. Applique cette version uniquement dans cette conversation, pas le ZIP v1.0 ni une ancienne copie locale. Si tu ne peux pas lire le fichier, dis-le et arrête-toi. Je t’autorise à créer les fichiers de résultat dans ce dossier de test, sans écraser de fichier. Demande-moi le lien de mon produit ou mes avis anonymisés.
 
 Tu peux aussi ouvrir [SKILL.md](SKILL.md) et coller le contenu à partir du premier titre si l’accès web est indisponible. Commence par un exemple fictif, sans données sensibles.
 
